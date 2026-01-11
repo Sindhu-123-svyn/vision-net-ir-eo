@@ -1,5 +1,10 @@
 # 🛰️ EO/IR Image & Video Classification for Military and Surveillance
 
+## 👥 Project Type
+This is a **group hackthon project** developed as part of a hackathon submission.  
+All team members contributed collaboratively to design, development, and testing.
+
+
 ---
 
 ## 📌 Table of Contents
@@ -61,15 +66,15 @@ The primary goal is to enhance **real-time situational awareness** and support *
 
 ### 📥 1. Clone the Repository
 <pre>
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/Sindhu-123-svyn/vision-net-ir-eo.git
+cd vision-net-ir-eo
 </pre>
 
 ### ▶️ 2. Run the Streamlit App
 
 **In Google Colab:**
 <pre>
-!streamlit run /content/drive/MyDrive/HAL_HACKTHON/abhi/streamlit_app.py &>/dev/null&
+!streamlit run /content/drive/MyDrive/HAL_HACKATHON/EO_IR_Project/streamlit_app.py &>/dev/null&
 </pre>
 
 **Locally:**
@@ -115,4 +120,4 @@ git push origin feature/your-feature-name
 For questions, issues, or collaborations, feel free to:
 
 - Open an issue on GitHub.
-- Contact: abhipatilrcb@gmail.com
+- Contact: sindhuhullur3@gmail.com
